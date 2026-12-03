@@ -1,0 +1,73 @@
+# Claims of this repository in checkable form. Written 3 December 2026.
+# s(n) is the smallest side of a square that holds n unit squares with pairwise disjoint interiors.
+# The replay is complete (ended 05:57 on 3 December 2026); no count here is still moving.
+
+claims:
+  - id: lower-31-6
+    statement: "s(31) >= 6"
+    proved_form: "no 31 pairwise disjoint open boxes (squares of one side sigma > 1, any rotation) lie in [0,6]^2; scaling by 6/L turns a packing of 31 unit squares in side L < 6 into such boxes"
+    scope: {n: 31, board: "[0,6]^2", sigma: "(1, 3000/2989]", marks: 33, marks_file: data/marks.json, vacancy_pairs: 528, mirror: "x -> 6 - x"}
+    status: "complete at the level of the replay; Lean theorem conditional on the engine's claims for the rows of 272 classes and on ClassFree for one class"
+    classes:
+      total: 273                  # the 528 pairs of vacant marks up to the mirror
+      mirror_fixed: 18            # the mirror cut (16, 0, 3000000) is used on 17; class 1ffefbfff's tree has no cut at the root
+      closed_by_replay: 273
+      assembled_in_lean: 272      # P6.s31_eq_six_except, hypothesis `claims`
+      skipped_in_lean: ["1fffffcff (index 228): 223 pigeonhole leaves, no Lean lemma yet; hypothesis `rest`"]
+      free_in_lean_without_engine: ["1fff7dfff (index 93): M3.class93_free"]
+      table: data/classes.csv
+      recount: "python3 -B data/recount.py (standard library; reads only data/)"
+    evidence:
+      replay:
+        program: "tools/n31b.py (sha256 b436be83a25eb982..., data/SHA256SUMS), the program key of the rows 433040d2b154d383..."
+        engine: "Mira Cult's geometry kernel of the n = 18 proof, Mira-Cult/math commit 78bec6aacebf304d942a9225e16c2f18165778ff, 20 files checked by Git blob hash, rules unchanged; de Winter's print patch for guard leaves; the incremental driver inc_plain for 269 classes, verify1/report for 4"
+        guards: "verify_band (273 classes) and verify_pigeon (one class) in tools/n31b.py, exact integers, written apart from the search"
+        trees: {file: data/cases.json.xz, nodes: 17959567, leaves: 8979920, end_leaves: 1844037, guard_leaves: 7135660, pigeon_leaves: 223}
+        verdicts: {C1: 2247463, C2: 37313, F1: 14026, F2: 160, G0: 2476692, G1: 4204043, P0: 100, P1: 123, failed: 0}
+        verdict_sha256: 127a5091d5b32ac56291234e3af795099da04f6dcf1a9d3d21cb9228ce57c934
+        rows: "data/parts.tar.xz, one file per class, each file's SHA-256 in data/classes.csv"
+        receipt: data/n31_receipt.json
+        positive_control: "25 boxes of side 11/10 on a 5 x 5 grid stay open (feasible), and no guard fires on them (control_band [2, 0])"
+      cover_premise:
+        lean: "S31Cover.strict_cover_premise (standard axioms)"
+        python: "tools/cover6.py (exact rationals); tools/test_cover6.py (broken racks must fail)"
+      lean:
+        theorem: "P6.s31_eq_six_except (claims : forall c in data, ReplayTrueText S31Replay64.t64 c.root c.rows) (rest : forall i in skipped, ClassFree (3000/2989) (classList.getD i (0,0,none))) : IsMinimumSide 31 6"
+        file: lean_cover/part6/all/P6Final.lean (written by lean_cover/part6/all.py from data/)
+        axioms: "propext, Classical.choice, Quot.sound and 81 native_decide facts (P6Chunk0.ok ... P6Chunk77.ok, P6.missing, S31Replay64.cover64, S31Replay64.rows64)"
+        base: "S31Classes.s31_eq_six_of_classes (smax) (1 < smax) (forall e in classList, ClassFree smax e) : IsMinimumSide 31 6 (standard axioms)"
+        engine_rules: "Part 8: the rules proved sound for the model (Move.apply_sound, conflict_sound, closes_of_run, stateClaim_of_run; standard axioms)"
+        leaf_checker: "Part 9: engineClaim_of_check; on a sample, 131 of 131 C1 and 4 of 4 C2 leaves closed, 0 of 11 F leaves (no fine stage)"
+        one_class_without_engine: "M3.class93_free (smax) : ClassFree smax (classList.getD 93 (0,0,none)); standard axioms and 21 native_decide facts; 5 h 9 min on 4 processes, 1 December 2026"
+        build_logs: [lean_cover/build.log, lean_cover/part6/all/run_par.log, lean_cover/part6/all/P6Final.log]
+      negative_controls:
+        - "lean_cover/part6/mutate.py and ReplayTest.lean: dropped row, wrong stage, wrong tiles, wrong path, guard row at an engine leaf, grid 0, duplicate row, trailing line; each refused"
+        - "lean_cover/part3/TreeTest.lean `mutations`: seven wrong trees or roots, each refused"
+        - "lean_cover/part4/GuardTest.lean: generated box sets on both sides of the strict test and structural mutations; agrees with verify_band on 400 generated and 600 real box sets"
+        - "lean_cover/part10/mut.py: three wrong trees of class 1fff7dfff (guard axis swapped, a tile not owned, a leaf made an engine leaf); the walk leaves each open"
+        - "tools/test_cover6.py: racks with a mark moved or removed fail the cover check"
+    replay: "CAP=6 BOX_SMAX=3000/2989 BOX_OWN=closed REPLAY_PARTS=DIR python3 -I tools/n31b.py --cases cases.json --out out --jobs 10 (docs/REPLAY.md, section 3)"
+    replay_cost: {replay: "230.0 CPU-hours, three runs on 30 November, 1 and 3 December 2026 on 10 workers of an Apple M4", lean_assembly: "about 2 min to write and 8 min to build on 4 processes (1,658 CPU-s)", lean_walk_one_class: "5 h 9 min on 4 processes"}
+    not_done:
+      - "no human has reviewed any program, proof or document; no outside review"
+      - "the Lean theorem assumes the engine's claims for 8,975,239 rows (2,298,430 closed, 6,676,809 guard), established by running compiled C++ once, on one machine and toolchain"
+      - "ClassFree for class 1fffffcff is assumed in Lean; the replay closed it, with 223 pigeonhole leaves checked by verify_pigeon (Python)"
+      - "the fine stage's own 128-bin rows are argued with margins (docs/ENGINE_SPEC.md 5.6), not checked exactly"
+      - "the Lean walk, which needs no engine claim, ran on one class of 273; all of them would take 73,600 to 119,300 CPU-hours at today's speed (docs/OPEN_WORK.md)"
+      - "verify_band (run by the replay) and bandOK (named by the Lean premise) agree on 1,000 box sets; their equality is not proved"
+      - "the engine's sources carry no licence (jlevy/squares#1050); tools/n31b.py quotes about 5.9 KB of them in its patches (THIRD_PARTY_NOTICES.md)"
+
+  - id: exact-value
+    statement: "s(31) = 6"
+    upper_half: "the 6 x 6 grid (Lean: chelokot's Records/SquareNumbers.lean)"
+    lower_half: "claim lower-31-6"
+    status: "as lower-31-6"
+
+shared_facts:
+  marks: data/marks.json
+  class_table: data/classes.csv
+  trees: data/cases.json.xz
+  rows: data/parts.tar.xz
+  recount: "python3 -B data/recount.py"
+  digests: "data/SHA256SUMS (shipped files; shasum -a 256 -c data/SHA256SUMS from the root), data/RUN_SHA256 (unpacked rows and the run's outputs)"
+  replay_output: "n31_replay_out.zip, release asset of the tag claim-2026-12-03 (518 MB, 21.7 GB unpacked): the run's n31_certificate.json (13.5 GB) and n31_verdicts.json (8.2 GB) byte for byte (data/RUN_SHA256), with its README and the sources it hashed; its receipt and lean_cover/build.sh, check.py and NOTICE.md are the repository's copies, with local paths removed"

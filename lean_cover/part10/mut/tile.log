@@ -1,0 +1,10 @@
+tree 2699 nodes, 1350 leaves, range [0, 1), R = 4, nr = 24
+root 45030 ms
+path 6323 ms
+n 0 1 8462 ok
+n 0 2 12508 ok
+n 0 3 10710 ok
+n 0 4 16836 ok
+n 0 5 15081 ok
+l 0 G open 0
+done leaves [0, 1): closed 0 of 1, open engine leaves 0, open guard leaves 1; cut steps 5, 63597 ms in cut steps, walk 63625 ms, all 114978 ms

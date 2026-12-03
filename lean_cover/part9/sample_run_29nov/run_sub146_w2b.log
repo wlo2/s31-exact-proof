@@ -1,0 +1,12 @@
+1ffffe7ff	R=4	len=23	engine=C 1 14 2 64	lean=closed	413957 ms	root 44723 ms
+1ffffef7f	R=4	len=17	engine=C 1 18 1 64	lean=closed	348185 ms	root 54546 ms
+1ffffeffd	R=4	len=22	engine=F 1 28 0 40	lean=open	493785 ms	root 47124 ms
+1fffff7bf	R=4	len=17	engine=C 1 24 3 64	lean=closed	464054 ms	root 61886 ms
+1fffff9ff	R=4	len=18	engine=C 1 29 2 64	lean=closed	433694 ms	root 63979 ms
+1fffffbf7	R=4	len=19	engine=C 1 20 0 64	lean=closed	494885 ms	root 60524 ms
+1fffffdbf	R=4	len=28	engine=C 1 13 3 64	lean=closed	840892 ms	root 60271 ms
+1fffffdfe	R=4	len=12	engine=C 1 28 2 64	lean=closed	304790 ms	root 61185 ms
+1ffffff77	R=4	len=16	engine=C 1 6 3 64	lean=closed	382408 ms	root 60555 ms
+1ffffffbb	R=4	len=20	engine=C 1 17 1 64	lean=closed	309811 ms	root 40286 ms
+1ffffffdb	R=4	len=17	engine=C 1 24 1 64	lean=closed	294610 ms	root 34180 ms
+1ffffffee	R=4	len=14	engine=C 1 1 0 64	lean=closed	202516 ms	root 32524 ms

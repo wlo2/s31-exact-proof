@@ -1,0 +1,47 @@
+--- third_party/chelokot_spa/formal/SquarePackingArchive/Area.lean	2026-11-27 16:35:21
++++ lean_cover/ported/SquarePackingArchive/Area.lean	2026-11-27 16:41:54
+@@ -1,3 +1,4 @@
++-- Modified for Mathlib v4.36.0 (lean_cover/ported.patch): four defs marked noncomputable; Set.ofPred_and added to one simp.
+ import SquarePackingArchive.Geometry
+ import Mathlib.Analysis.Calculus.Deriv.Mul
+ import Mathlib.Analysis.Calculus.Deriv.Pow
+@@ -23,7 +24,7 @@
+ lemma measurableSet_rightTriangleProductRegion (width height : ℝ) :
+     MeasurableSet (rightTriangleProductRegion width height) := by
+   rw [rightTriangleProductRegion]
+-  simp only [mem_Ioc]
++  simp only [mem_Ioc, Set.ofPred_and]
+   have first_measurable : Measurable (fun point : ℝ × ℝ => point.1) := measurable_fst
+   have second_measurable : Measurable (fun point : ℝ × ℝ => point.2) := measurable_snd
+   have upper_measurable :
+@@ -705,10 +706,10 @@
+         rfl]
+   exact (isOpenMap_add_left square.center.toPlane).comp square.frame.isOpenMap_rotation
+ 
+-def unitSquareInterior : Set Plane :=
++noncomputable def unitSquareInterior : Set Plane :=
+   Set.pi univ fun _ => Ioo (-(1 / 2)) (1 / 2)
+ 
+-def unitSquareClosure : Set Plane :=
++noncomputable def unitSquareClosure : Set Plane :=
+   Set.pi univ fun _ => Icc (-(1 / 2)) (1 / 2)
+ 
+ lemma closure_unitSquareInterior :
+@@ -732,7 +733,7 @@
+   intro coordinate coordinate_mem
+   exact convex_Ioo _ _
+ 
+-def PlacedSquare.interiorRegion (square : PlacedSquare) : Set Plane :=
++noncomputable def PlacedSquare.interiorRegion (square : PlacedSquare) : Set Plane :=
+   square.transform '' unitSquareInterior
+ 
+ lemma PlacedSquare.isOpen_interiorRegion (square : PlacedSquare) :
+@@ -841,7 +842,7 @@
+   simp only [dilatePlane, Pi.smul_apply, smul_eq_mul] at coordinate_equality
+   exact mul_left_cancel₀ factor_nonzero coordinate_equality
+ 
+-def PlacedSquare.dilatedInteriorRegion
++noncomputable def PlacedSquare.dilatedInteriorRegion
+     (square : PlacedSquare) (factor : ℝ) : Set Plane :=
+   dilatePlane factor '' square.interiorRegion
+ 

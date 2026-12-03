@@ -1,0 +1,11 @@
+tree 2699 nodes, 1350 leaves, range [0, 1), R = 4, nr = 24, E = 2
+tableRowsOK true, tableLamOK true, rootOK true, B>0 true, tree ok true, guardsOwned true
+root 55783 ms
+path 10528 ms
+n 0 1 14160 ok
+n 0 2 15734 ok
+n 0 3 15493 ok
+n 0 4 15023 ok
+n 0 5 12750 ok
+l 0 E open retry 22763 ms
+done leaves [0, 1): closed 0 of 1, open engine leaves 1, open guard leaves 0; cut steps 5, 73160 ms in cut steps, walk 95940 ms, all 162251 ms

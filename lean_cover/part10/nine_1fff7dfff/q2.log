@@ -1,0 +1,36 @@
+tree 2699 nodes, 1350 leaves, range [308, 310), R = 4, nr = 24, E = 2
+tableRowsOK true, tableLamOK true, rootOK true, B>0 true, tree ok true, guardsOwned true
+root 59955 ms
+path 11200 ms
+n 175 1 15503 ok
+n 175 2 14171 ok
+n 175 3 19285 ok
+n 229 4 17223 ok
+n 229 5 16221 ok
+n 264 6 19056 ok
+n 282 7 18675 ok
+n 288 8 42520 ok
+n 308 9 53306 ok
+n 308 10 52698 ok
+n 308 11 54724 ok
+l 308 G ok 0 retry 34611 ms
+n 309 11 34705 ok
+l 309 G ok 0 retry 26953 ms
+done leaves [308, 310): closed 2 of 2, open engine leaves 0, open guard leaves 0; cut steps 12, 358087 ms in cut steps, walk 419689 ms, all 490844 ms
+tree 2699 nodes, 1350 leaves, range [1168, 1169), R = 4, nr = 24, E = 2
+tableRowsOK true, tableLamOK true, rootOK true, B>0 true, tree ok true, guardsOwned true
+root 59987 ms
+path 9181 ms
+n 175 1 11240 ok
+n 175 2 11444 ok
+n 366 3 19463 ok
+n 556 4 26375 ok
+n 981 5 26728 ok
+n 1045 6 25220 ok
+n 1107 7 26049 ok
+n 1117 8 29057 ok
+n 1130 9 29511 ok
+n 1157 10 32068 ok
+n 1168 11 33604 ok
+l 1168 G ok 0 retry 28698 ms
+done leaves [1168, 1169): closed 1 of 1, open engine leaves 0, open guard leaves 0; cut steps 11, 270759 ms in cut steps, walk 299477 ms, all 368645 ms

@@ -1,0 +1,57 @@
+lean Geometry
+lean_cover/ported/SquarePackingArchive/Geometry.lean:2:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+lean Area
+lean_cover/ported/SquarePackingArchive/Area.lean:27:22: warning: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
+lean Unavoidable
+lean_cover/ported/SquarePackingArchive/Unavoidable.lean:64:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean BoundaryUnavoidable
+lean Triangle
+lean Friedman
+lean_cover/ported/SquarePackingArchive/Friedman.lean:329:8: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean_cover/ported/SquarePackingArchive/Friedman.lean:333:8: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean_cover/ported/SquarePackingArchive/Friedman.lean:376:8: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean_cover/ported/SquarePackingArchive/Friedman.lean:380:8: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean_cover/ported/SquarePackingArchive/Friedman.lean:608:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean_cover/ported/SquarePackingArchive/Friedman.lean:622:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean_cover/ported/SquarePackingArchive/Friedman.lean:637:6: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean FriedmanStrip
+lean StaggeredLattice
+lean S31Cover
+lean_cover/S31Cover.lean:57:33: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean_cover/S31Cover.lean:60:33: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean_cover/S31Cover.lean:63:33: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean_cover/S31Cover.lean:66:33: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean_cover/S31Cover.lean:68:33: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'S31Cover.strict_cover_premise' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+'real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ real._native.native_decide.ax_1_1,
+ real._native.native_decide.ax_1_2]
+'free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ real._native.native_decide.ax_1_1,
+ real._native.native_decide.ax_1_2,
+ S31Replay64.cover64._native.native_decide.ax_1_1,
+ S31Replay64.rows64._native.native_decide.ax_1_1]
+'mutations' depends on axioms: [propext, Classical.choice, Quot.sound, mutations._native.native_decide.ax_1_1]

@@ -1,0 +1,42 @@
+'M3.class93_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ M3.class_ok._native.native_decide.ax_1_1,
+ M3.cover_ok._native.native_decide.ax_1_1,
+ M3.lam64._native.native_decide.ax_1_1,
+ M3.piece0._native.native_decide.ax_1_1,
+ M3.piece1._native.native_decide.ax_1_1,
+ M3.piece10._native.native_decide.ax_1_1,
+ M3.piece11._native.native_decide.ax_1_1,
+ M3.piece12._native.native_decide.ax_1_1,
+ M3.piece13._native.native_decide.ax_1_1,
+ M3.piece14._native.native_decide.ax_1_1,
+ M3.piece15._native.native_decide.ax_1_1,
+ M3.piece2._native.native_decide.ax_1_1,
+ M3.piece3._native.native_decide.ax_1_1,
+ M3.piece4._native.native_decide.ax_1_1,
+ M3.piece5._native.native_decide.ax_1_1,
+ M3.piece6._native.native_decide.ax_1_1,
+ M3.piece7._native.native_decide.ax_1_1,
+ M3.piece8._native.native_decide.ax_1_1,
+ M3.piece9._native.native_decide.ax_1_1,
+ cover64._native.native_decide.ax_1_1,
+ rows64._native.native_decide.ax_1_1]
+        2.02 real         1.03 user         0.91 sys
+          2768994304  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              171331  page reclaims
+                1230  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 205  voluntary context switches
+                1759  involuntary context switches
+         18656155511  instructions retired
+          5146499470  cycles elapsed
+           398482040  peak memory footprint

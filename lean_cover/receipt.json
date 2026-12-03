@@ -1,0 +1,242 @@
+{
+ "status": "LEAN_COVER_PROVED",
+ "theorem": "S31Cover.strict_cover_premise: every closed unit square, any orientation, lying strictly inside (0,6)^2 contains one of the 33 marks of markList",
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "marks": [
+  [
+   "1",
+   "7/8"
+  ],
+  [
+   "2",
+   "7/8"
+  ],
+  [
+   "3",
+   "7/8"
+  ],
+  [
+   "4",
+   "7/8"
+  ],
+  [
+   "5",
+   "7/8"
+  ],
+  [
+   "1/2",
+   "69/40"
+  ],
+  [
+   "3/2",
+   "69/40"
+  ],
+  [
+   "5/2",
+   "69/40"
+  ],
+  [
+   "7/2",
+   "69/40"
+  ],
+  [
+   "9/2",
+   "69/40"
+  ],
+  [
+   "11/2",
+   "69/40"
+  ],
+  [
+   "1",
+   "103/40"
+  ],
+  [
+   "2",
+   "103/40"
+  ],
+  [
+   "3",
+   "103/40"
+  ],
+  [
+   "4",
+   "103/40"
+  ],
+  [
+   "5",
+   "103/40"
+  ],
+  [
+   "1/2",
+   "137/40"
+  ],
+  [
+   "3/2",
+   "137/40"
+  ],
+  [
+   "5/2",
+   "137/40"
+  ],
+  [
+   "7/2",
+   "137/40"
+  ],
+  [
+   "9/2",
+   "137/40"
+  ],
+  [
+   "11/2",
+   "137/40"
+  ],
+  [
+   "1",
+   "171/40"
+  ],
+  [
+   "2",
+   "171/40"
+  ],
+  [
+   "3",
+   "171/40"
+  ],
+  [
+   "4",
+   "171/40"
+  ],
+  [
+   "5",
+   "171/40"
+  ],
+  [
+   "1/2",
+   "41/8"
+  ],
+  [
+   "3/2",
+   "41/8"
+  ],
+  [
+   "5/2",
+   "41/8"
+  ],
+  [
+   "7/2",
+   "41/8"
+  ],
+  [
+   "9/2",
+   "41/8"
+  ],
+  [
+   "11/2",
+   "41/8"
+  ]
+ ],
+ "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+ "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+ "chelokot_commit": "e1e9ef5de4cf419f62cd7971f7a8faaffaa7771e",
+ "reduction": {
+  "theorem": "S31Classes.s31_eq_six_of_classes: for every smax > 1, if ClassFree smax e holds for each of the 273 entries e of classList, then IsMinimumSide 31 6, i.e. s(31) = 6",
+  "engine_theorem": "S31Classes.s31_eq_six_of_engine: the same at smax = 3000/2989",
+  "hypothesis": "ClassFree smax (a, b, cut): no open boxes of one side in (1, smax], one per mark other than a and b, with first-quadrant unit frames, inside [0,6]^2, pairwise disjoint, each holding its mark in the closed concentric unit square, with no mark (vacant ones included) strictly nearer to a box's centre than its own, in the max norm of the box's frame, and, if cut = some j, with centre x <= 3 for box j",
+  "classes": 273,
+  "cut_classes": 18,
+  "box_smax": "3000/2989",
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "n31b_sha256": "6f777cc3076f9c278c5989e7a7a05a88ab1cc4db455823f79e1293629487540d"
+ },
+ "trusted_engine": {
+  "theorem": "S31Replay64.s31_eq_six_of_rows: for classes given with their files (classList index, mask, root line, tree, replay part file) passing S31Engine.replayOK on the 64-bin table, the rows' claims and ClassFree 3000/2989 for the other classes give IsMinimumSide 31 6",
+  "full_theorem": "S31Replay64.s31_eq_six_of_all_rows: the same for classes covering all of classList, with the rows' claims the only hypothesis",
+  "hypothesis": "S31Engine.ReplayTrueText: every verdict row of the replay's part file is right about its query (the class's owned tiles and the row's path) on the table: a C or F row's query is infeasible on valid rows (EngineClaim); a G row's printed state is valid (StateClaim) and passes bandOK, which verify_band computes",
+  "checked_in_lean": "the table's rows and cover (Part 2), the root line against the classList entry, the tree's cuts and shape, the guard tiles owned, the band guard sound (Part 4), the rows paired one to one with the tree's leaves by path (Part 6)",
+  "trusted": [
+   "Mira Cult's engine rules",
+   "de Winter's print patch",
+   "the incremental driver (inc_plain)",
+   "g++",
+   "verify_band computing bandOK",
+   "the replay writing each row for the path it ran",
+   "the Lean kernel and the native_decide compiler"
+  ],
+  "table": {
+   "bins": 64,
+   "file": "part2/initial-64",
+   "sha256": "55f320de1f4df00e8f85deaaad067c9ef65cccc5b9d520ad743a3bac59a01526",
+   "builder": "n31b.box_certified_init",
+   "certificate": "part2/cert-64"
+  },
+  "axioms": {
+   "S31Engine.band_sound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "S31Engine.classFree_of_replayText": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "S31Engine.s31_eq_six_of_full_replay": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "S31Replay64.s31_eq_six_of_rows": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "S31Replay64.cover64._native.native_decide.ax_1_1",
+    "S31Replay64.rows64._native.native_decide.ax_1_1"
+   ],
+   "S31Replay64.s31_eq_six_of_all_rows": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "S31Replay64.cover64._native.native_decide.ax_1_1",
+    "S31Replay64.rows64._native.native_decide.ax_1_1"
+   ]
+  },
+  "class_data": "lean_cover/part6 (all.py, run.sh): per-class batches, built once the replay's part files exist"
+ },
+ "sources": {
+  "S31Cover.lean": "cd87f09cd407df14fb23ca17dcbc48046e511b3535ff7ae71fbc68ae65a9a756",
+  "build.sh": "217883f877fb517fa29e3b4aaadc5a90dcb9357a8d3afb3d982a6f0aa75fb197",
+  "check.py": "fbef3984bc18b38cccf4875f473ea24aec9ff895f34cb09298a677ad0fb40aec",
+  "NOTICE.md": "7ca79dc4b4f8923e1adbb10da829bb36c91e90527987d8fa90bd5fea596a0464",
+  "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+  "ported.patch": "71f3314e5ec7b866bf07bac6ac88009ff155379a80b9e12750a8e7c461ff2699",
+  "ported/LICENSE": "0ca42234e7e75daa9d94096c6d24b54ea9c77060d9471e769ba0ab43cacc189f",
+  "S31Classes.lean": "2315a16552104d221f8b73b499dc762bd1bfc5f0844029ac23f4218be7726522",
+  "ported/SquarePackingArchive/Geometry.lean": "51e626a98059575612a31820338a79f7e464cbd9c77419cb173128d89d67454c",
+  "ported/SquarePackingArchive/Area.lean": "e183bb78802f8c7807cc5cd39f328248f99586527383928ae957b9b7a892b451",
+  "ported/SquarePackingArchive/Unavoidable.lean": "42926ce88332cc57833b653a5befd5a239444167d1da6aab694a7b3c15a9fc7c",
+  "ported/SquarePackingArchive/BoundaryUnavoidable.lean": "d69b17db1bb6573a4b5f849324ed4d271c579aaedbcab7800ef8a15bb667d987",
+  "ported/SquarePackingArchive/Triangle.lean": "899280d25b461fe38217e410e467da876d70502990474fdf2dce62ae92c1eca8",
+  "ported/SquarePackingArchive/Friedman.lean": "27dbe1f6701064f6d92b4cd1624bc4246492d944e622049892817315768c924c",
+  "ported/SquarePackingArchive/FriedmanStrip.lean": "a7b5b2f68031dcea0d4d232f5ae07851701f660959b6accc2924f8a5fc7988ab",
+  "ported/SquarePackingArchive/StaggeredLattice.lean": "ebf4d71258d1e0c240ccf9397e4f6fb30b89ffacf622a2c3dd1ca7351f62c705",
+  "ported/SquarePackingArchive/Records/SquareNumbers.lean": "4571e541917f79ade333ed1a9e20a999607f8dbba6440e00dfc73aba40842e2c",
+  "S31Engine.lean": "3424dd95434d4601b96746c3b1bc5f73246ebd775b4a33328b1cc54d191aeb38",
+  "S31Table.lean": "effa27b0f32f09e901fc79e7d86276f9cd8e4046e79fbce3d8d0a14201e0ba40",
+  "S31Init.lean": "d51321dcf00584d1952178c3b7efc05a8173134a6b562f31cc5ceb6675a6de83",
+  "S31Tree.lean": "8fb60ddc989285b53cad48faba69fcaf2a4d6cb0f55a1567b82a79c12b96bb97",
+  "S31Guard.lean": "60bc6f79a19b628409741ddc05b35183f7da7844bed7f174ab6a4b8fd3e8220e",
+  "S31Assembly.lean": "47378e506c0ed13c22e0b23aed5f8ce9a4fc573d2ced4d25d2f5d3dd8e1b9e16",
+  "S31Replay64.lean": "eb785345869f1f5e33bded132b41426bb6e485a05d2a6c1ba4916eefede0f75f",
+  "part2/initial-64": "55f320de1f4df00e8f85deaaad067c9ef65cccc5b9d520ad743a3bac59a01526",
+  "part2/cert-64": "7d0d3eed29947bcf3590333b8ecfffd2680e5455007fefa5556f3603c2d94176"
+ }
+}

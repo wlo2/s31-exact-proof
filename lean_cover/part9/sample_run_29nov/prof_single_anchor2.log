@@ -1,0 +1,10 @@
+parse (rows 64): 18 ms
+pre (32768): 40 ms
+init: 1 ms
+banTab (live rows 64): 0 ms
+arcTab (1984): 953 ms
+round 1 (no arcs): (some true): 157 ms
+round 0 (arcs): (some true): 2920 ms
+24 rounds at the root: true, engine C 1 28 1 64: 19765 ms
+whole leaf (R=4, 20 cuts): lean closed, engine C 1 28 1 64: 176239 ms
+exit 0

@@ -1,0 +1,6 @@
+leaf 276 G len 13: path 405335 ms, leafOK false
+  extra from t=4: rounds 4..7: no conflict, leafOK true (34226 ms)
+leaf 308 G len 11: path 318340 ms, leafOK false
+  extra from t=4: rounds 4..7: no conflict, leafOK true (28242 ms)
+leaf 309 G len 11: path 267125 ms, leafOK false
+  extra from t=4: rounds 4..7: no conflict, leafOK true (16066 ms)
